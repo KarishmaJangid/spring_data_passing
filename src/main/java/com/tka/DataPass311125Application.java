@@ -8,6 +8,7 @@ public class DataPass311125Application {
 
 	public static void main(String[] args) {
 		SpringApplication.run(DataPass311125Application.class, args);
+	    System.out.println("Hello world");
 	}
 
 }
